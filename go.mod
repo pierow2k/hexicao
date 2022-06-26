@@ -1,8 +1,8 @@
 module github.com/pierow2k/hexicao
 
-go 1.16
+go 1.18
 
-require github.com/spf13/cobra v1.2.1
+require github.com/spf13/cobra v1.5.0
 
 require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
