@@ -158,7 +158,7 @@ func FromNNumber(nnumber string) (string, error) {
 		count++               // represent the 'N'
 
 	Loop:
-		for index := 0; index < len(nnumber); index++ {
+		for index := range len(nnumber) {
 			switch {
 			case index == NNumberMaxLength-2: // index 4: last possible char
 				count += strings.IndexByte(allchars, nnumber[index]) + 1
