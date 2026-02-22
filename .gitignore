@@ -101,4 +101,3 @@ dist/*
 !dist/.gitkeep
 doc/*.md
 Makefile
-.go*.yml
