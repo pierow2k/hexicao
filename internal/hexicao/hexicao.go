@@ -19,4 +19,8 @@ const (
 
 	// HexICAOLength is the length of a hexadecimal ICAO identifier.
 	HexICAOLength = 6
+	// BinaryLength is the length of a binary ICAO identifier.
+	BinaryLength = 24
+	// OctalLength is the length of an octal ICAO identifier.
+	OctalLength = 8
 )
