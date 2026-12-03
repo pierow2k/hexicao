@@ -1,3 +1,4 @@
+//nolint:goconst,funlen
 package hexicao_test
 
 import (
@@ -9,6 +10,7 @@ import (
 
 func TestQuery(t *testing.T) {
 	t.Parallel()
+
 	tests := []struct {
 		name      string
 		queryData hexicao.QueryData
@@ -157,16 +159,20 @@ func TestQuery(t *testing.T) {
 	for _, testTable := range tests {
 		t.Run(testTable.name, func(t *testing.T) {
 			t.Parallel()
+
 			got, gotErr := hexicao.Query(testTable.queryData)
 			if gotErr != nil {
 				if !testTable.wantErr {
 					t.Errorf("Query() failed: %v", gotErr)
 				}
+
 				return
 			}
+
 			if testTable.wantErr {
 				t.Fatal("Query() succeeded unexpectedly")
 			}
+
 			if !reflect.DeepEqual(got, testTable.want) {
 				t.Errorf("Query() = %v, want %v", got, testTable.want)
 			}

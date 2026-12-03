@@ -172,6 +172,7 @@ func dispatch(cfg Config, result hexicao.QueryData) error {
 		return jsonOutput(result)
 	case cfg.OutputPlainText:
 		plainTextOutput(result)
+
 		return nil
 	default:
 		return renderTable(cfg, result)
