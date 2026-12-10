@@ -3,7 +3,7 @@ module github.com/pierow2k/hexicao
 go 1.26.11
 
 require (
-	github.com/jedib0t/go-pretty/v6 v6.9.4
+	github.com/jedib0t/go-pretty/v6 v6.9.5
 	github.com/spf13/cobra v1.10.2
 )
 
